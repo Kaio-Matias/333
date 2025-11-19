@@ -1,0 +1,98 @@
+/* Main Table Setup Incluidng Date Number Fonts, Size and Color */
+.mainTable {
+	background-color: #FFFFFF;
+	border: 1px solid #000000;
+ }
+
+/* Month and Year Row Setup */
+.monthYearRow {
+    line-height: 12pt;
+	background-color: #FFFFFF;
+	text-align: center;
+	vertical-align: middle;
+	background-image: url(images/monthBg.gif);
+	}
+/* Month and Year Text Setup */
+.monthYearText {
+	font-family: Geneva, Verdana, Arial, sans-serif;
+	font-size: 10px;
+	font-weight: Bold;
+	color: #252216;
+	}
+
+/* Day Names Row Setup */
+.dayNamesRow {
+    line-height: 12pt;
+	background-color: #F5F4D3;
+	text-align: center;
+	vertical-align: middle;
+
+	}
+/* Day Name Setup */
+.dayNamesText {
+    font-family: Geneva, Verdana, Arial, sans-serif; 
+	font-size: 8px;
+	font-weight: Bold;
+	color: #433D27;
+	background-image: url(images/dayBg.gif);
+	}
+
+/* Alignments, Font Face, Size and Color for Date Numbers and Row Height */
+.rows {
+	font-family: Geneva, Verdana, Arial, sans-serif;
+	font-size: 9px;
+	color: #433D27;
+    line-height: 12pt;
+	text-align: center;
+	vertical-align: middle;
+	}
+
+/* Color of Today's Date */
+.today {
+	color: #CF0000;
+    }
+
+/*
+---------------------------------------------------------------------------
+The classes below determine how the calendar background markings will look.
+---------------------------------------------------------------------------
+
+Remove the "background-image..." lines to remove graphics as table cell background images.
+
+If you do use images, change the "background-color..." to a sililar color to that
+of your image. This will help persons with slow connections to see the event markings.
+
+You can optionally remove the "background-color..." lines to only use graphics.
+
+*/
+
+/* Normal Cell Background (date number with no event markings) */
+.s2 {
+	background-image:  url("images/cdef.gif");
+	background-color: #EEEEEE;
+	}
+/* Empty Cell Background (empty cells with no date numbers) */
+.s20 {
+	background-image:  url("images/cdef5.gif");
+	background-color: #EBEBEB;
+	}
+/* Mark Start Cell Background (usually a slashed graphic to show availability or solid for events) */
+.s21 {
+	background-image:  url("images/cdef2.gif");
+	background-color: #F5E0D8;
+	}
+/* Mark Solid Cell Background (solid marked event date background) */
+.s22 {
+	background-image:  url("images/cdef2.gif");
+	background-color: #F5E0D8;
+	}
+/* Mark End Cell Background (usually a slashed graphic to show availability or solid for events) */
+.s23 {
+	background-image:  url("images/cdef2.gif");
+	background-color: #F5E0D8;
+	}
+/* Mark End/Start Cell Background (usually a slashed graphic to show availability or solid for events) */
+.s24 {
+	background-image:  url("images/cdef2.gif");
+	background-color: #F5E0D8;
+	}

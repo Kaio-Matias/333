@@ -1,0 +1,12 @@
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-= GESTÃO DE VENDAS =-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Arquivo Encontrado!
+
+Inserindo no banco...
+
+=-=-=-=-=-=-=-=-=-=-     GESTÃO DE VENDAS - DESPESAS     -=-=-=-=-=-=-=-=-=-=
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=      Resumo      =-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+=-=-=-=-=-=-=-=-=-=-= Data: 06/11/2003 Hora: 15:11:25 -=-=-=-=-=-=-=-=-=-=-=
+=- Quantidades de linhas  boa(s): 2075 linha(s)
+=- Quantidades de linhas ruim(s): 3930 linha(s)
+=-       Total de linhas        : 6127 linha(s)
+=- Processado em: 1.3283809 segundos

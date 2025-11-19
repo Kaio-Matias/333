@@ -1,0 +1,97 @@
+<html>
+<head>
+<title>Easily Simple Calendar - Instructions</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000">
+<p><b><font face="Verdana, Arial, Helvetica, sans-serif" size="4" color="#000000">Easily 
+  Simple Calendar<br>
+  </font> </b> <font face="Verdana, Arial, Helvetica, sans-serif" size="1">&copy; 
+  2001-2003 <a href="http://calendar.esscripts.com" target="_blank"><font color="#000099">Easily 
+  Simple Scripts</font></a><br>
+  Latest Version: 4.0 - November 12, 2003</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b><font size="3">INSTRUCTIONS:</font></b></font></p>
+<p><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. Installation</font></strong></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">To 
+        install the script, simply upload all of the files in the zip file it to your server. </font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">To test the installation, type in the web address for the test file in 
+a web browser (Example: &quot;http://www.yourdomain.com/calendar.php&quot;). If everything appears like the calendar on our web site, everything was uploaded correctly!</font></p>
+<p><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">&gt;&gt; IMPORTANT &lt;&lt; </font></strong></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">&gt; In order for the calendar to display correctly, make sure that your DOCTYPE is set correctly (the first line in your PHP or HTML files).</font></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">&gt; There must be link to the CSS file in the header of your pages that use the ESCalendar script.</font></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">&gt; Not following these guidelines will results in the calendar displaying incorrectly in some browsers.</font></p>
+<p><font size="2" face="Verdana, Arial, Helvetica, sans-serif">-- SEE THE FILE calendar.php FOR AN EXAMPLE OF A CORRECTLY FORMATTED FILE --</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="3" color="#000000"><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. mySQL Setup </font></strong></font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">To use the ESCalendar Script with mySQL, first you need to set up a database. These instructions assume you already have a general understanding of setting up a database connection. If you need help with this, there are numerous tutorials online and your web hosting provider could be of assistance.</font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">1</font><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">) Open the escalDB.php file and edit the parameters for your specific database connection.</font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">2) Save and upload the file to the server with the other escal files.</font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">3) Execute the file escalInstall.php by typing in the address in a web browser. This should set up the database connection and install the database. If there are errors, please check the settings in the escalDB.php file and try again.</font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">4) Move the escalAE.php file to another folder and/or rename it for security reasons. This file will let you add/edit/delete events from the SQL database. If you don't move and/or rename this file, others may be able to access your administration interface and change events on your calendar. </font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">5) You have the option to set the path and file name to the file that will display the calendar. You set this variable at the top of the escalAE.php file. This will add a link to the administrative interface that will allow you to quickly view the changes on the actual events calendar.</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="3" color="#000000"><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. Calendar Setup </font></strong></font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">There are many documented features in the escal.php file that can be modified.</font></p>
+<p><font color="#000000" size="2" face="Verdana, Arial, Helvetica, sans-serif">!! The most important thing to remember is to always set the calendar width equal to a multiple of 7. (Examples, 98, 105, 119, 238, etc...)</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="3" color="#000000"><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. Customize Calendar </font></strong></font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">To customize the calendar including colors, fonts, graphics, etc., edit the calStyleDefault.CSS file. Additional themes are available under the Themes topic at our forum, <a href="http://www.esscripts.com/forum/" target="_blank">http://www.esscripts.com/forum/</a>.</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="3" color="#000000"><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. Command line variables </font></strong></font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">There 
+  are two ways to use command-line variables:</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">The 
+  first way is used when loading the ESCalendar script directly in a web browser 
+  or via the PHP include function. After the full URL put a ? (question mark) 
+  before the first variable and put an &amp; (ampersand) between each of the other 
+  variables you want to set. Do not use any spaces. </font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">NOTE: 
+  You must call the full script URL address when sending command line variables 
+  via an include or require PHP function.</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">The 
+  second way, if using the ESCalendar script as a function, is to send each variable 
+  or set them as global within the function. (All of the calendars on the Easily 
+  Simple Calendar web site are used this way).</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">See 
+  <a href="http://www.php.net" target="_blank"><font color="#000099"><b>http://www.php.net</b></font></a> 
+  for help with functions and the include command.</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">Many 
+  of these options can be set in the script itself, in the configuration file, 
+  or called via the command line. See the escalendar.php script for more information.</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b>mo</b><br>
+  MONTH TO DISPLAY<br>
+  </font><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">mo=mm<br>
+  Default: Current month if not specified</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b>yr</b><br>
+  YEAR TO DISPLAY<br>
+  yr=yyyy <br>
+  Default: Current year if not specified</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b>es<br>
+  </b>START DATE OF DATE MARKING<br>
+  es=yyyy-mm-dd</font><font face="Verdana, Arial, Helvetica, sans-serif" size="2"><br>
+  Default: None<br>
+</font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b>ee<br>
+  </b> END DATE OF DATE MARKING<br>
+  ee=yyyy-mm-dd<br>
+  </font><font face="Verdana, Arial, Helvetica, sans-serif" size="2">Default: 
+  None<br>
+  </font><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"> 
+  </font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">***<br>
+  To send multiple start and end dates, separate each date by an &quot;x&quot;.<br>
+  An example would be &quot;?es=2001-10-05x2001-11-1&amp;ee=2004-10-12x2004-11-8&quot;<br>
+  This marks Oct. 5, 2004 -- Oct. 12, 2004 and Nov. 1, 2004 -- Nov. 8, 2004.<br>
+  <br>
+  The date can be sent in most any format as long as the month appears before 
+  the day. For example, to mark December 19, 2004 you can use &quot;2004-12-19&quot;, 
+  &quot;12-19-2004&quot;,&quot;Dec 19, 2004&quot;,&quot;December 19 2004&quot;, 
+  and more. If you want to mark a date regardless of the year, just omit the year 
+  like &quot;12-19&quot;, or &quot;Dec 19&quot;.<br>
+  <br>
+  *** </font></p>
+<p> <font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"><b><font size="3"><strong><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000">::. Examples </font></strong></font></b></font></p>
+<p><font face="Verdana, Arial, Helvetica, sans-serif" size="2" color="#000000"> http://www.yourdomain.com/escalendar.php?mo=12&amp;yr=2001&amp;es=2004-12-18&amp;ee=2004-12-20<br>
+  or include (&quot;http://www.yourdomain.com/escalendar.php?mo=12&amp;yr=2001&amp;es=2004-12-18&amp;ee=2004-12-20&quot;);<br>
+   
+  Either of these will result in a calendar for December of 2004 with the dates 
+12-18 through 12-20 marked.</font></p>
+</body>
+</html>
